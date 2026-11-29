@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 17731773,
       "digest": "sha256:38a1cf65e03a1bbea59954e53b4c5db0c0e889abcb380c556531a5b2a90955fc",
-      "download_count": 16,
+      "download_count": 24,
       "created_at": "2026-11-27T10:41:49Z",
       "updated_at": "2026-11-27T10:42:01Z",
       "browser_download_url": "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-darwin-amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 16712677,
       "digest": "sha256:c49be606c01720fb48380e57c7bde4151051853a869480c323126571154df063",
-      "download_count": 70,
+      "download_count": 138,
       "created_at": "2026-11-27T10:41:49Z",
       "updated_at": "2026-11-27T10:42:00Z",
       "browser_download_url": "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 17197047,
       "digest": "sha256:2026b1ed95f923ca78e7c0cfed61cbbaad913c3607a9ea9943207d96e328f3af",
-      "download_count": 127,
+      "download_count": 216,
       "created_at": "2026-11-27T10:41:48Z",
       "updated_at": "2026-11-27T10:42:00Z",
       "browser_download_url": "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-linux-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 15745732,
       "digest": "sha256:acb8ae454793955d2bf61e57b23646cebda5ae37abe5498ee5fa3b16d96cba07",
-      "download_count": 21,
+      "download_count": 31,
       "created_at": "2026-11-27T10:41:49Z",
       "updated_at": "2026-11-27T10:41:58Z",
       "browser_download_url": "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-linux-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 17570683,
       "digest": "sha256:9a9ccb8ccc71539b298b10e22eb1f3b2965ab1ddc8c41eb7bea93137601166e0",
-      "download_count": 167,
+      "download_count": 314,
       "created_at": "2026-11-27T10:41:49Z",
       "updated_at": "2026-11-27T10:42:01Z",
       "browser_download_url": "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-windows-amd64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 15822675,
       "digest": "sha256:ecde952949becdb7d4b9ebbaa9880657b23fa94c90ea39ae4d4d9f0e099d2a89",
-      "download_count": 22,
+      "download_count": 27,
       "created_at": "2026-11-27T10:42:00Z",
       "updated_at": "2026-11-27T10:42:03Z",
       "browser_download_url": "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-windows-arm64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1208,
       "digest": "sha256:9657a39e23d75ff156b5af2e886632de1aa1b5144e8b1473dda713908e6bf372",
-      "download_count": 50,
+      "download_count": 81,
       "created_at": "2026-11-27T10:42:01Z",
       "updated_at": "2026-11-27T10:42:01Z",
       "browser_download_url": "https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/checksums.txt"
