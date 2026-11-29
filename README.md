@@ -14,13 +14,13 @@ x install cc-connect
 
 ## Code insight
 
-Total: **247,570** lines of code across **776** files in the top 5 languages.
+Total: **248,371** lines of code across **778** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 232,248 | 19,387 | 26,122 | 704 |
-| Tsx | 6,728 | 81 | 493 | 31 |
-| Json | 4,625 | 0 | 0 | 15 |
+| Go | 232,735 | 19,415 | 26,148 | 706 |
+| Tsx | 6,873 | 93 | 505 | 31 |
+| Json | 4,673 | 0 | 0 | 15 |
 | Yaml | 2,173 | 0 | 601 | 2 |
 | TypeScript | 1,081 | 13 | 116 | 24 |
 
@@ -32,27 +32,27 @@ Total: **247,570** lines of code across **776** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.5.4` (2026-11-27)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 16,514 · **Forks**: 1,787 · **Open issues**: 794 · **Contributors**: 229
+- **Stars**: 16,517 · **Forks**: 1,787 · **Open issues**: 795 · **Contributors**: 230
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 896 · **Open PRs**: 208 · **Closed issues**: 631 · **Open issues**: 163 · **Commits**: 2005
+- **Releases**: 59 · **Merged PRs**: 900 · **Open PRs**: 195 · **Closed issues**: 632 · **Open issues**: 163 · **Commits**: 2019
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 7 | 157 | 70 | 27 | 17 | 235 |
-| last60d | 2026-09-29 | 9 | 234 | 124 | 46 | 41 | 360 |
-| 90d | 2026-08-30 | 10 | 288 | 154 | 89 | 50 | 448 |
-| last180d | 2026-06-01 | 25 | 456 | 193 | 276 | 76 | 683 |
-| 360d | 2025-12-03 | 59 | 896 | 208 | 631 | 163 | 1585 |
-| last720d | 2024-12-08 | 59 | 896 | 208 | 631 | 163 | 2005 |
+| 30d | 2026-10-30 | 7 | 159 | 69 | 26 | 18 | 0 |
+| last60d | 2026-09-30 | 8 | 237 | 122 | 45 | 39 | 0 |
+| 90d | 2026-08-31 | 10 | 291 | 150 | 88 | 50 | 0 |
+| last180d | 2026-06-02 | 25 | 454 | 183 | 273 | 73 | 0 |
+| 360d | 2025-12-04 | 59 | 900 | 195 | 632 | 163 | 0 |
+| last720d | 2024-12-09 | 59 | 900 | 195 | 632 | 163 | 2019 |
 
 ## Release assets
 
@@ -66,14 +66,6 @@ Total: **247,570** lines of code across **776** files in the top 5 languages.
 | [cc-connect-v1.5.4-windows-arm64.zip](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-windows-arm64.zip) | 15.1 MiB | `native/win/arm64` |
 | [checksums.txt](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/checksums.txt) | 1.2 KiB | `other` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/cc-connect). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.5.4` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for cc-connect lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cc-connect` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +75,4 @@ Install metadata for cc-connect lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:00:11Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:11:12Z._
