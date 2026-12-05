@@ -14,13 +14,13 @@ x install cc-connect
 
 ## 代码洞察
 
-合计: **254,244** 行代码（覆盖前 5 种语言、共 **797** 个文件）。
+合计: **256,648** 行代码（覆盖前 5 种语言、共 **812** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 238,581 | 19,966 | 26,588 | 725 |
+| Go | 240,844 | 20,018 | 26,753 | 739 |
 | Tsx | 6,873 | 93 | 505 | 31 |
-| Json | 4,700 | 0 | 0 | 15 |
+| Json | 4,841 | 0 | 0 | 16 |
 | Yaml | 2,173 | 0 | 601 | 2 |
 | TypeScript | 1,081 | 13 | 116 | 24 |
 
@@ -31,40 +31,40 @@ x install cc-connect
 
 ## 发布
 
-- **最新版本**: `v1.5.5-beta.1` (2026-11-27)
-- **最近提交**: 2026-12-04
+- **最新版本**: `v1.5.5` (2026-12-04)
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 16,564 · **Fork**: 1,802 · **开放 issue**: 799 · **贡献者**: 233
+- **Star**: 16,581 · **Fork**: 1,809 · **开放 issue**: 799 · **贡献者**: 235
 
 ## 累计统计
 
-- **发布数**: 60 · **已合并 PR**: 918 · **开放 PR**: 197 · **已关闭 issue**: 643 · **开放 issue**: 156 · **提交数**: 2066
+- **发布数**: 61 · **已合并 PR**: 926 · **开放 PR**: 199 · **已关闭 issue**: 646 · **开放 issue**: 153 · **提交数**: 2087
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 8 | 165 | 70 | 22 | 14 | 235 |
-| last60d | 2026-10-05 | 9 | 250 | 128 | 43 | 38 | 377 |
-| 90d | 2026-09-05 | 11 | 300 | 152 | 85 | 50 | 478 |
-| last180d | 2026-06-07 | 26 | 453 | 185 | 266 | 69 | 669 |
-| 360d | 2025-12-09 | 60 | 918 | 197 | 643 | 156 | 1621 |
-| last720d | 2024-12-14 | 60 | 918 | 197 | 643 | 156 | 2066 |
+| 30d | 2026-11-05 | 9 | 169 | 76 | 22 | 12 | 242 |
+| last60d | 2026-10-06 | 10 | 254 | 133 | 43 | 33 | 384 |
+| 90d | 2026-09-06 | 12 | 307 | 154 | 85 | 48 | 487 |
+| last180d | 2026-06-08 | 27 | 454 | 186 | 264 | 68 | 679 |
+| 360d | 2025-12-10 | 61 | 926 | 199 | 646 | 153 | 1631 |
+| last720d | 2024-12-15 | 61 | 926 | 199 | 646 | 153 | 2087 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [cc-connect-v1.5.4-darwin-amd64.tar.gz](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-darwin-amd64.tar.gz) | 16.9 MiB | `native/darwin/x64` |
-| [cc-connect-v1.5.4-darwin-arm64.tar.gz](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-darwin-arm64.tar.gz) | 15.9 MiB | `native/darwin/arm64` |
-| [cc-connect-v1.5.4-linux-amd64.tar.gz](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-linux-amd64.tar.gz) | 16.4 MiB | `native/linux/x64` |
-| [cc-connect-v1.5.4-linux-arm64.tar.gz](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-linux-arm64.tar.gz) | 15.0 MiB | `native/linux/arm64` |
-| [cc-connect-v1.5.4-windows-amd64.zip](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-windows-amd64.zip) | 16.8 MiB | `native/win/x64` |
-| [cc-connect-v1.5.4-windows-arm64.zip](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/cc-connect-v1.5.4-windows-arm64.zip) | 15.1 MiB | `native/win/arm64` |
-| [checksums.txt](https://github.com/chenhg5/cc-connect/releases/download/v1.5.4/checksums.txt) | 1.2 KiB | `other` |
+| [cc-connect-v1.5.5-darwin-amd64.tar.gz](https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-darwin-amd64.tar.gz) | 17.1 MiB | `native/darwin/x64` |
+| [cc-connect-v1.5.5-darwin-arm64.tar.gz](https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-darwin-arm64.tar.gz) | 16.1 MiB | `native/darwin/arm64` |
+| [cc-connect-v1.5.5-linux-amd64.tar.gz](https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-linux-amd64.tar.gz) | 16.6 MiB | `native/linux/x64` |
+| [cc-connect-v1.5.5-linux-arm64.tar.gz](https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-linux-arm64.tar.gz) | 15.2 MiB | `native/linux/arm64` |
+| [cc-connect-v1.5.5-windows-amd64.zip](https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-windows-amd64.zip) | 16.9 MiB | `native/win/x64` |
+| [cc-connect-v1.5.5-windows-arm64.zip](https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/cc-connect-v1.5.5-windows-arm64.zip) | 15.2 MiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/chenhg5/cc-connect/releases/download/v1.5.5/checksums.txt) | 1.2 KiB | `other` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ cc-connect 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T03:31:16Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T09:26:13Z._
