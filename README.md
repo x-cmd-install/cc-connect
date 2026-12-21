@@ -14,11 +14,11 @@ x install cc-connect
 
 ## Code insight
 
-Total: **327,139** lines of code across **1107** files in the top 5 languages.
+Total: **328,193** lines of code across **1114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 311,117 | 24,042 | 31,819 | 1032 |
+| Go | 312,171 | 24,051 | 31,903 | 1039 |
 | Tsx | 6,902 | 100 | 505 | 31 |
 | Json | 4,871 | 0 | 0 | 16 |
 | Yaml | 2,215 | 0 | 617 | 2 |
@@ -32,27 +32,27 @@ Total: **327,139** lines of code across **1107** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.5.7-beta.1` (2026-12-04)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 16,706 · **Forks**: 1,854 · **Open issues**: 836 · **Contributors**: 255
+- **Stars**: 16,712 · **Forks**: 1,855 · **Open issues**: 849 · **Contributors**: 257
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 1120 · **Open PRs**: 211 · **Closed issues**: 672 · **Open issues**: 164 · **Commits**: 2292
+- **Releases**: 63 · **Merged PRs**: 1124 · **Open PRs**: 212 · **Closed issues**: 674 · **Open issues**: 175 · **Commits**: 2296
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 7 | 301 | 94 | 21 | 26 | 228 |
-| last60d | 2026-10-21 | 12 | 401 | 151 | 56 | 41 | 477 |
-| 90d | 2026-09-21 | 14 | 473 | 175 | 80 | 64 | 630 |
-| last180d | 2026-06-23 | 25 | 591 | 202 | 226 | 79 | 793 |
-| 360d | 2025-12-25 | 63 | 1120 | 211 | 672 | 164 | 1827 |
-| last720d | 2024-12-30 | 63 | 1120 | 211 | 672 | 164 | 2292 |
+| 30d | 2026-11-21 | 6 | 298 | 97 | 23 | 37 | 232 |
+| last60d | 2026-10-22 | 12 | 401 | 151 | 56 | 51 | 481 |
+| 90d | 2026-09-22 | 14 | 475 | 175 | 78 | 75 | 634 |
+| last180d | 2026-06-24 | 24 | 592 | 203 | 225 | 89 | 797 |
+| 360d | 2025-12-26 | 63 | 1124 | 212 | 674 | 175 | 1831 |
+| last720d | 2024-12-31 | 63 | 1124 | 212 | 674 | 175 | 2296 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for cc-connect lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:43:18Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:31:27Z._
