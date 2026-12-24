@@ -31,28 +31,28 @@ Total: **334,016** lines of code across **1186** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.5.7-beta.1` (2026-12-04)
+- **Latest**: `v1.5.8-beta.1` (2026-12-04)
 - **Last commit**: 2026-12-22
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 16,721 · **Forks**: 1,863 · **Open issues**: 850 · **Contributors**: 257
+- **Stars**: 16,737 · **Forks**: 1,867 · **Open issues**: 850 · **Contributors**: 257
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 1139 · **Open PRs**: 230 · **Closed issues**: 674 · **Open issues**: 176 · **Commits**: 2312
+- **Releases**: 64 · **Merged PRs**: 1139 · **Open PRs**: 234 · **Closed issues**: 674 · **Open issues**: 176 · **Commits**: 2312
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 6 | 299 | 114 | 23 | 37 | 247 |
-| last60d | 2026-10-24 | 12 | 402 | 157 | 53 | 52 | 496 |
-| 90d | 2026-09-24 | 14 | 487 | 193 | 76 | 74 | 649 |
-| last180d | 2026-06-26 | 24 | 603 | 221 | 220 | 90 | 812 |
-| 360d | 2025-12-28 | 63 | 1139 | 230 | 674 | 176 | 1846 |
-| last720d | 2025-01-02 | 63 | 1139 | 230 | 674 | 176 | 2312 |
+| 30d | 2026-11-24 | 6 | 245 | 121 | 22 | 36 | 247 |
+| last60d | 2026-10-25 | 13 | 398 | 165 | 53 | 52 | 496 |
+| 90d | 2026-09-25 | 15 | 487 | 197 | 76 | 74 | 649 |
+| last180d | 2026-06-27 | 25 | 603 | 225 | 218 | 89 | 812 |
+| 360d | 2025-12-29 | 64 | 1139 | 234 | 674 | 176 | 1846 |
+| last720d | 2025-01-03 | 64 | 1139 | 234 | 674 | 176 | 2312 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for cc-connect lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:11:26Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:07:28Z._
