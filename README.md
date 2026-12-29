@@ -37,22 +37,22 @@ Total: **334,016** lines of code across **1186** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 16,764 · **Forks**: 1,877 · **Open issues**: 856 · **Contributors**: 257
+- **Stars**: 16,772 · **Forks**: 1,879 · **Open issues**: 856 · **Contributors**: 257
 
 ## Totals (cumulative)
 
-- **Releases**: 64 · **Merged PRs**: 1139 · **Open PRs**: 254 · **Closed issues**: 674 · **Open issues**: 182 · **Commits**: 2312
+- **Releases**: 64 · **Merged PRs**: 1139 · **Open PRs**: 255 · **Closed issues**: 674 · **Open issues**: 182 · **Commits**: 2312
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 5 | 209 | 141 | 20 | 42 | 218 |
-| last60d | 2026-10-29 | 12 | 385 | 179 | 51 | 55 | 466 |
-| 90d | 2026-09-29 | 14 | 469 | 214 | 73 | 76 | 600 |
-| last180d | 2026-07-01 | 22 | 599 | 245 | 204 | 95 | 795 |
-| 360d | 2026-01-02 | 64 | 1139 | 254 | 674 | 182 | 1846 |
-| last720d | 2025-01-07 | 64 | 1139 | 254 | 674 | 182 | 2312 |
+| 30d | 2026-11-29 | 5 | 205 | 142 | 20 | 41 | 218 |
+| last60d | 2026-10-30 | 12 | 384 | 180 | 50 | 55 | 466 |
+| 90d | 2026-09-30 | 13 | 468 | 216 | 71 | 74 | 600 |
+| last180d | 2026-07-02 | 22 | 599 | 246 | 203 | 95 | 795 |
+| 360d | 2026-01-03 | 64 | 1139 | 255 | 674 | 182 | 1846 |
+| last720d | 2025-01-08 | 64 | 1139 | 255 | 674 | 182 | 2312 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for cc-connect lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:44:22Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:03:39Z._
